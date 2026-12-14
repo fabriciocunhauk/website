@@ -4,6 +4,7 @@ import spacegoogles from "@/public/images/space-googles-homepage.jpeg";
 import invoicePro from "@/public/images/invoicepro-homepage.jpeg";
 import outdoors from "@/public/images/outdoors-homepage.jpg";
 import proffy from "@/public/images/proffy-homepage.jpg";
+import movieSearch from "@/public/images/movieSearch.png";
 
 export type Project = Readonly<{
   id: number;
@@ -52,14 +53,14 @@ export const projects: ReadonlyArray<Project> = [
   },
   {
     id: 4,
-    name: "Colonia Malhada",
-    imgURL: "https://github.com/fabriciocunhauk/Projeto-chacara-colonia-malhada/raw/master/src/images/front-page.PNG",
+     name: "Movie Search",
+    imgURL: movieSearch,
     links: {
-      demo: "https://projeto-chacara-colonia-malhada.vercel.app",
-      github: "https://github.com/fabriciocunhauk/Projeto-chacara-colonia-malhada",
+      demo: "https://react-movies-search-alpha.vercel.app",
+      github: "https://github.com/fabriciocunhauk/react-movies-search",
     },
     description: "",
-    technologies: ["React", "JavaScript ", "Styled-Components"],
+    technologies: ["React", "TypeScript", "Tailwind CSS", "Api Connection"],
   },
   {
     id: 5,
@@ -137,5 +138,16 @@ export const projects: ReadonlyArray<Project> = [
     },
     description: "",
     technologies: ["React", "TypeScript", "Tailwind CSS"],
+  },
+  {
+    id: 12,
+    name: "Colonia Malhada",
+    imgURL: "https://github.com/fabriciocunhauk/Projeto-chacara-colonia-malhada/raw/master/src/images/front-page.PNG",
+    links: {
+      demo: "https://projeto-chacara-colonia-malhada.vercel.app",
+      github: "https://github.com/fabriciocunhauk/Projeto-chacara-colonia-malhada",
+    },
+    description: "",
+    technologies: ["React", "JavaScript ", "Styled-Components"],
   },
 ];
